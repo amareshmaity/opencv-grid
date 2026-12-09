@@ -1,0 +1,7 @@
+.venv
+.vscode
+data/*/videos
+data/processed
+notes-reference/
+pdfs/
+docs/
