@@ -129,7 +129,7 @@ The HSV color space (Hue, Saturation, Value) is a cylindrical or cone-shaped dig
 
 ### Definition
 
-The LAB color space (specifically CIELAB or CIE $L^{*}a^{*}b^{*}$) is a mathematically precise color model defined by the International Commission on Illumination (CIE) in 1976. Unlike RGB and HSV, it is designed to be completely **device-independent** and spans the entire spectrum of human color perception.
+The LAB color space ( specifically CIELAB or CIE $L^{*}a^{*}b^{*}$ ) is a mathematically precise color model defined by the International Commission on Illumination (CIE) in 1976. Unlike RGB and HSV, it is designed to be completely **device-independent** and spans the entire spectrum of human color perception.
 
 ![alt text](../images/lab-color-space.png)
 
